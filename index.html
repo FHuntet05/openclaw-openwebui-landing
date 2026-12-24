@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OpenClaw y Open WebUI: funcionalidades principales</title>
+  <meta name="description" content="Resumen de las grandes funcionalidades de OpenClaw y Open WebUI, dos plataformas para tener tu propio asistente de IA.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <nav class="container nav">
+      <a href="#inicio" class="brand">🦞 OpenClaw <span>&amp;</span> Open WebUI</a>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="#openclaw">OpenClaw</a></li>
+        <li><a href="#openwebui">Open WebUI</a></li>
+        <li><a href="#comparativa">Comparativa</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="inicio" class="hero">
+    <div class="container">
+      <p class="eyebrow">Asistentes de IA que tú controlas</p>
+      <h1>Dos formas de tener IA en tu propio entorno</h1>
+      <p class="lead">
+        <strong>OpenClaw</strong> es un asistente que vive en tus canales de chat y en tus dispositivos.
+        <strong>Open WebUI</strong> es una interfaz web para conversar con modelos de IA, locales o en la nube.
+      </p>
+      <div class="hero-actions">
+        <a href="#openclaw" class="btn primary">Explorar OpenClaw</a>
+        <a href="#openwebui" class="btn ghost">Explorar Open WebUI</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="openclaw" class="section">
+    <div class="container">
+      <h2>OpenClaw</h2>
+      <p class="section-intro">Un asistente de IA de código abierto que corre en tu propio equipo y te responde en los canales que ya usas.</p>
+      <div class="grid">
+        <article class="card">
+          <h3>🧠 Gateway local</h3>
+          <p>Un único Gateway es el plano de control de sesiones, herramientas, eventos y conexiones con canales.</p>
+        </article>
+        <article class="card">
+          <h3>💬 Canales de chat</h3>
+          <p>Conecta el asistente con WhatsApp, Telegram, Slack, Discord, Google Chat, Signal, iMessage, Teams y más.</p>
+        </article>
+        <article class="card">
+          <h3>🖥️ Control UI y CLI</h3>
+          <p>Administra el asistente desde la interfaz de control, la línea de comandos o la TUI.</p>
+        </article>
+        <article class="card">
+          <h3>🧩 Herramientas, skills y plugins</h3>
+          <p>Amplía lo que puede hacer el asistente con herramientas, habilidades reutilizables y plugins.</p>
+        </article>
+        <article class="card">
+          <h3>🔌 Modelos intercambiables</h3>
+          <p>Trabaja con proveedores de modelos alojados o locales, y cámbialos sin reconfigurar todo lo demás.</p>
+        </article>
+        <article class="card">
+          <h3>📱 Apps y nodos</h3>
+          <p>Complementos para macOS, iOS, Android, Windows y Linux con voz, Canvas, cámara o pantalla según la plataforma.</p>
+        </article>
+        <article class="card">
+          <h3>⏰ Automatizaciones</h3>
+          <p>Programa recordatorios, revisiones periódicas y trabajos en segundo plano.</p>
+        </article>
+        <article class="card">
+          <h3>🔐 Tus datos, tu control</h3>
+          <p>El estado, la memoria y las credenciales viven en tu equipo. Los mensajes solo salen hacia los proveedores que tú configures.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="openwebui" class="section alt">
+    <div class="container">
+      <h2>Open WebUI</h2>
+      <p class="section-intro">Una interfaz web autoalojada, inspirada en las herramientas de chat de IA, para usar modelos locales o compatibles con la API de OpenAI.</p>
+      <div class="grid">
+        <article class="card">
+          <h3>🤖 Múltiples modelos</h3>
+          <p>Cambia entre modelos locales (por ejemplo, con Ollama) y servicios compatibles con la API de OpenAI.</p>
+        </article>
+        <article class="card">
+          <h3>📚 RAG con tus documentos</h3>
+          <p>Sube documentos y haz preguntas sobre ellos, con recuperación de contexto integrada.</p>
+        </article>
+        <article class="card">
+          <h3>🌐 Búsqueda web</h3>
+          <p>Permite que el modelo consulte la web para respuestas con información actual.</p>
+        </article>
+        <article class="card">
+          <h3>👥 Multiusuario y permisos</h3>
+          <p>Administra cuentas, roles y acceso a modelos para un equipo o una familia.</p>
+        </article>
+        <article class="card">
+          <h3>🛠️ Herramientas y funciones</h3>
+          <p>Extiende el chat con herramientas y funciones propias para tareas específicas.</p>
+        </article>
+        <article class="card">
+          <h3>🎙️ Voz y generación de imágenes</h3>
+          <p>Conversa por voz y conecta motores de generación de imágenes, según tu configuración.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="comparativa" class="section">
+    <div class="container">
+      <h2>Comparativa rápida</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Aspecto</th>
+              <th>OpenClaw</th>
+              <th>Open WebUI</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Enfoque principal</td><td>Asistente que actúa en tus canales y dispositivos</td><td>Interfaz web para conversar con modelos</td></tr>
+            <tr><td>Dónde lo usas</td><td>WhatsApp, Telegram, Slack, Discord y más</td><td>Navegador web</td></tr>
+            <tr><td>Documentos</td><td>Mediante herramientas y skills</td><td>RAG integrado</td></tr>
+            <tr><td>Multiusuario</td><td>Pensado para un asistente personal</td><td>Cuentas y roles</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="section alt">
+    <div class="container">
+      <h2>Preguntas frecuentes</h2>
+      <details>
+        <summary>¿Puedo usar los dos juntos?</summary>
+        <p>Sí. Open WebUI sirve para chatear desde el navegador y OpenClaw para actuar en tus canales. Ambos pueden apuntar a modelos locales o en la nube.</p>
+      </details>
+      <details>
+        <summary>¿Necesito una máquina potente?</summary>
+        <p>No necesariamente. Puedes usar modelos alojados por proveedores externos; un equipo local más potente solo hace falta si quieres correr modelos en tu propio hardware.</p>
+      </details>
+      <details>
+        <summary>¿Mis datos se quedan en mi equipo?</summary>
+        <p>Ambos proyectos están pensados para autoalojarse. Lo que se envía a un proveedor de modelos depende de la configuración que elijas.</p>
+      </details>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Página informativa hecha con HTML, CSS y JavaScript puros.</p>
+      <p class="small">OpenClaw y Open WebUI son proyectos de código abierto de sus respectivos autores.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
